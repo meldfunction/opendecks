@@ -1,3 +1,5 @@
+**Created:** 28 February 2026 · **Last edited:** 28 April 2026
+
 ```markdown
 # OpenDecks
 A digital platform for deck-building and card game enthusiasts.
